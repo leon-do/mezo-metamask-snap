@@ -118,7 +118,7 @@ const Index = () => {
     <>
       <div
         style={{
-          height: '100vh',
+          height: '90vh',
           backgroundImage:
             'url("https://cdn.sanity.io/images/9zunswfd/production/b3a7db601127f269d420115fcbcd6cbfda42ea3e-1174x957.webp")',
           backgroundSize: '100% auto',
