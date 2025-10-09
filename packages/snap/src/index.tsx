@@ -1,4 +1,4 @@
-import type { OnHomePageHandler, OnInstallHandler } from '@metamask/snaps-sdk';
+import type { OnHomePageHandler } from '@metamask/snaps-sdk';
 import {
   Box,
   Heading,
@@ -20,7 +20,7 @@ export const onHomePage: OnHomePageHandler = async () => {
         <Banner title="Important Update" severity="info">
           <Link href="https://docs.metamask.io">Learn more</Link>
         </Banner>
-        <Button name="log-button">Log Button</Button>
+        <Button>Button</Button>
       </Box>
     ),
   };
