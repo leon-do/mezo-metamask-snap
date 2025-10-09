@@ -147,21 +147,19 @@ const Index = () => {
           Bring Mezo to MetaMask.
         </div>
 
-        {!installedSnap && (
-          <div
-            onClick={requestSnap}
-            style={{
-              marginTop: '50px',
-              fontSize: '20px',
-              backgroundColor: 'black',
-              padding: '20px 40px',
-              borderRadius: '20px',
-              cursor: 'pointer',
-            }}
-          >
-            Connect Mezo
-          </div>
-        )}
+        <div
+          onClick={requestSnap}
+          style={{
+            marginTop: '50px',
+            fontSize: '20px',
+            backgroundColor: 'black',
+            padding: '20px 40px',
+            borderRadius: '20px',
+            cursor: 'pointer',
+          }}
+        >
+          {!installedSnap ? 'Connect Mezo' : 'Connected'}
+        </div>
 
         {installedSnap && (
           <i
