@@ -115,91 +115,153 @@ const Index = () => {
   };
 
   return (
-    <Container>
-      <Heading>
-        Welcome to <Span>template-snap</Span>
-      </Heading>
-      <Subtitle>
-        Get started by editing <code>src/index.tsx</code>
-      </Subtitle>
-      <CardContainer>
-        {error && (
-          <ErrorMessage>
-            <b>An error happened:</b> {error.message}
-          </ErrorMessage>
-        )}
-        {!isMetaMaskReady && (
-          <Card
-            content={{
-              title: 'Install',
-              description:
-                'Snaps is pre-release software only available in MetaMask Flask, a canary distribution for developers with access to upcoming features.',
-              button: <InstallFlaskButton />,
-            }}
-            fullWidth
-          />
-        )}
-        {!installedSnap && (
-          <Card
-            content={{
-              title: 'Connect',
-              description:
-                'Get started by connecting to and installing the example snap.',
-              button: (
-                <ConnectButton
-                  onClick={requestSnap}
-                  disabled={!isMetaMaskReady}
-                />
-              ),
-            }}
-            disabled={!isMetaMaskReady}
-          />
-        )}
-        {shouldDisplayReconnectButton(installedSnap) && (
-          <Card
-            content={{
-              title: 'Reconnect',
-              description:
-                'While connected to a local running snap this button will always be displayed in order to update the snap if a change is made.',
-              button: (
-                <ReconnectButton
-                  onClick={requestSnap}
-                  disabled={!installedSnap}
-                />
-              ),
-            }}
-            disabled={!installedSnap}
-          />
-        )}
-        <Card
-          content={{
-            title: 'Send Hello message',
-            description:
-              'Display a custom message within a confirmation screen in MetaMask.',
-            button: (
-              <SendHelloButton
-                onClick={handleSendHelloClick}
-                disabled={!installedSnap}
-              />
-            ),
+    <>
+      <div
+        style={{
+          height: '100vh',
+          backgroundImage:
+            'url("https://cdn.sanity.io/images/9zunswfd/production/b3a7db601127f269d420115fcbcd6cbfda42ea3e-1174x957.webp")',
+          backgroundSize: '100% auto',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat',
+          backgroundColor: '#E6E6E6',
+          display: 'flex',
+          flexDirection: 'column', // stack children vertically
+          justifyContent: 'center',
+          alignItems: 'center',
+        }}
+      >
+        <img
+          src="https://mezo.org/assets/landing-bank-title-DnBg07r9.svg"
+          alt="mezo logo"
+          style={{
+            width: '90%',
           }}
-          disabled={!installedSnap}
-          fullWidth={
-            isMetaMaskReady &&
-            Boolean(installedSnap) &&
-            !shouldDisplayReconnectButton(installedSnap)
-          }
         />
-        <Notice>
-          <p>
-            Please note that the <b>snap.manifest.json</b> and{' '}
-            <b>package.json</b> must be located in the server root directory and
-            the bundle must be hosted at the location specified by the location
-            field.
-          </p>
-        </Notice>
-      </CardContainer>
-    </Container>
+        <div
+          style={{
+            color: 'black',
+            fontSize: '2.5vw',
+          }}
+        >
+          Bring Mezo to MetaMask.
+        </div>
+
+        {!installedSnap && (
+          <div
+            onClick={requestSnap}
+            style={{
+              marginTop: '50px',
+              fontSize: '20px',
+              backgroundColor: 'black',
+              padding: '20px 40px',
+              borderRadius: '20px',
+              cursor: 'pointer',
+            }}
+          >
+            Connect Mezo
+          </div>
+        )}
+
+        {installedSnap && (
+          <i
+            style={{
+              color: 'black',
+              fontSize: '1.5vw',
+              marginTop: '50px',
+            }}
+          >
+            Launch MetaMask and choose the Mezo Snap to begin.
+          </i>
+        )}
+      </div>
+    </>
+
+    // <Container>
+    //   <Heading>
+    //     Welcome to <Span>template-snap</Span>
+    //   </Heading>
+    //   <Subtitle>
+    //     Get started by editing <code>src/index.tsx</code>
+    //   </Subtitle>
+    //   <CardContainer>
+    //     {error && (
+    //       <ErrorMessage>
+    //         <b>An error happened:</b> {error.message}
+    //       </ErrorMessage>
+    //     )}
+    //     {!isMetaMaskReady && (
+    //       <Card
+    //         content={{
+    //           title: 'Install',
+    //           description:
+    //             'Snaps is pre-release software only available in MetaMask Flask, a canary distribution for developers with access to upcoming features.',
+    //           button: <InstallFlaskButton />,
+    //         }}
+    //         fullWidth
+    //       />
+    //     )}
+    //     {!installedSnap && (
+    //       <Card
+    //         content={{
+    //           title: 'Connect',
+    //           description:
+    //             'Get started by connecting to and installing the example snap.',
+    //           button: (
+    //             <ConnectButton
+    //               onClick={requestSnap}
+    //               disabled={!isMetaMaskReady}
+    //             />
+    //           ),
+    //         }}
+    //         disabled={!isMetaMaskReady}
+    //       />
+    //     )}
+    //     {shouldDisplayReconnectButton(installedSnap) && (
+    //       <Card
+    //         content={{
+    //           title: 'Reconnect',
+    //           description:
+    //             'While connected to a local running snap this button will always be displayed in order to update the snap if a change is made.',
+    //           button: (
+    //             <ReconnectButton
+    //               onClick={requestSnap}
+    //               disabled={!installedSnap}
+    //             />
+    //           ),
+    //         }}
+    //         disabled={!installedSnap}
+    //       />
+    //     )}
+    //     <Card
+    //       content={{
+    //         title: 'Send Hello message',
+    //         description:
+    //           'Display a custom message within a confirmation screen in MetaMask.',
+    //         button: (
+    //           <SendHelloButton
+    //             onClick={handleSendHelloClick}
+    //             disabled={!installedSnap}
+    //           />
+    //         ),
+    //       }}
+    //       disabled={!installedSnap}
+    //       fullWidth={
+    //         isMetaMaskReady &&
+    //         Boolean(installedSnap) &&
+    //         !shouldDisplayReconnectButton(installedSnap)
+    //       }
+    //     />
+    //     <Notice>
+    //       <p>
+    //         Please note that the <b>snap.manifest.json</b> and{' '}
+    //         <b>package.json</b> must be located in the server root directory and
+    //         the bundle must be hosted at the location specified by the location
+    //         field.
+    //       </p>
+    //     </Notice>
+    //   </CardContainer>
+    // </Container>
   );
 };
 
