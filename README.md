@@ -1,6 +1,6 @@
 # Mezo MetaMask Snap
 
-https://youtu.be/4bt8udi7po0?si=65niBqgFNQ6cJSg3&t=416
+<img width="400" height="400" alt="mazo-snap" src="https://github.com/user-attachments/assets/e34afc32-06d7-4c3d-a373-94fe2656bea2" />
 
 ## Overview
 
