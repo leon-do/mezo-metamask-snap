@@ -2,6 +2,10 @@
 
 https://youtu.be/4bt8udi7po0?si=65niBqgFNQ6cJSg3&t=416
 
+## Overview
+
+Bring Mezo Notifications to MetaMask.
+
 ## Edit Permissions
 
 ```

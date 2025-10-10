@@ -144,7 +144,7 @@ const Index = () => {
             fontSize: '2.5vw',
           }}
         >
-          Bring Mezo to MetaMask.
+          Bring Mezo Notifications to MetaMask.
         </div>
 
         <div
@@ -160,18 +160,6 @@ const Index = () => {
         >
           {!installedSnap ? 'Connect Mezo' : 'Connected'}
         </div>
-
-        {installedSnap && (
-          <i
-            style={{
-              color: 'black',
-              fontSize: '1.5vw',
-              marginTop: '50px',
-            }}
-          >
-            Launch MetaMask and choose the Mezo Snap to begin.
-          </i>
-        )}
       </div>
     </>
 
