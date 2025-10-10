@@ -7,7 +7,7 @@
     "url": "https://github.com/MetaMask/template-snap-monorepo.git"
   },
   "source": {
-    "shasum": "dvc4wo16FVzvkA6wxlNpjdzqUQSyux42pIlwK793sjk=",
+    "shasum": "cHHfD7BizAPz/NHOfj9hBnE0Y+ZdUPM+Q4PJMyUvx6c=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
@@ -28,7 +28,8 @@
       ]
     },
     "snap_notify": {},
-    "snap_manageState": {}
+    "snap_manageState": {},
+    "endowment:network-access": {}
   },
   "platformVersion": "9.3.0",
   "manifestVersion": "0.1"

@@ -3,8 +3,12 @@ import { Text } from '@metamask/snaps-sdk/jsx';
 
 // https://docs.metamask.io/snaps/features/cron-jobs/#2-implement-a-cron-job-handler
 export const onCronjob: OnCronjobHandler = async ({ request }) => {
+
+  // https://github.com/MetaMask/snaps/blob/main/packages/examples/packages/network-access/src/index.ts#L25
+  const response = await fetch(`https://jsonplaceholder.typicode.com/todos/${Math.floor(Math.random() * 100)}`).then(res => res.json());
+
   // https://docs.metamask.io/snaps/features/data-storage/#use-unencrypted-storage
-  const data = (await snap.request({
+  const state = (await snap.request({
     method: 'snap_manageState',
     params: {
       operation: 'get',
@@ -12,11 +16,14 @@ export const onCronjob: OnCronjobHandler = async ({ request }) => {
     },
   })) || { id: 1 };
 
+  // if old state then return
+
+  // https://docs.metamask.io/snaps/features/notifications/#expanded-view
   await snap.request({
     method: 'snap_notify',
     params: {
       type: 'inApp',
-      message: `message-here-${data.id}`,
+      message: response.title,
       title: 'Mezo',
       content: <Text> </Text>,
       footerLink: {
@@ -31,7 +38,7 @@ export const onCronjob: OnCronjobHandler = async ({ request }) => {
     method: 'snap_manageState',
     params: {
       operation: 'update',
-      newState: { id: Number(data.id) + 1 },
+      newState: { id: response.id },
       encrypted: false,
     },
   });
