@@ -1,5 +1,9 @@
 # Mezo MetaMask Snap
 
+Bring Mezo Notifications to MetaMask.
+
+This MetaMask Snap lets you receive important updates directly from the Mezo team. Stay informed about key announcements. Avoid unnecessary noise and keep your MetaMask experience focused and efficient.
+
 ![mezo-metamask-snap](https://github.com/user-attachments/assets/f6a9ecce-5622-4592-ad03-5cb4532a8308)<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 400 400" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
@@ -26,10 +30,6 @@
 </svg>
 
 https://github.com/user-attachments/assets/ffe496df-4140-44ee-9a72-469f99f4d814
-
-## Overview
-
-Bring Mezo Notifications to MetaMask.
 
 ## Edit Permissions
 
