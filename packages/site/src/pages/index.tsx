@@ -121,8 +121,8 @@ const Index = () => {
           height: '90vh',
           backgroundImage:
             'url("https://cdn.sanity.io/images/9zunswfd/production/b3a7db601127f269d420115fcbcd6cbfda42ea3e-1174x957.webp")',
-          backgroundSize: '100% auto',
           backgroundPosition: 'center',
+          backgroundSize: 'min(100vw, 100vh)',
           backgroundRepeat: 'no-repeat',
           backgroundColor: '#E6E6E6',
           display: 'flex',
